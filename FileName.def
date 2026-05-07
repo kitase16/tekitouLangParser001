@@ -1,0 +1,53 @@
+#define class as 1 after by first and name fix
+#define inherit as 3 after by 1 and name fix
+//#define heritable as 4 after by 3 and name fix   //heritable is overridebale to override access specifier??
+#define access as 4 after by 1 and name not fix
+#define let as 5 after by any and name not fix
+#define Function as 6 after by 5 and name not fix
+#define Name as 2 after by 1 and name not fix
+#define Tag as 7 after by 3 and name not fix
+#define ... as 0 after by 1 and name fix
+#define Overload as 3 after by 6 and name  fix
+#define VarName as 4 after by 5 and name not fix
+#define struct as 1 after by first and name fix
+#define Assembly as 1 after by first and name fix
+#define Interface as 1 after by first and name fix
+#define Override as 3 after by 6 and name fix
+#define OnFirst as 3 after by 6 and name fix
+#define Integer as 3 after by 5 and name fix
+#define String as 3 after by 5 and name fix
+#define As 3 after by 4 and name fix
+#define Lambada as 0 after by any and name fix
+#define return as 3 after by 5 and name fix
+#define new as 3 after by 2 and name fix
+#define correct as 4 after by any and name fix //delete command is not arrived yet so this is for deleteable command
+#define block as 1 after by first and name fix //block([?]){} is as arrived. it is breakable.
+#define break as 3 after by 5 and name fix
+
+class Name{
+
+inherit ClassB:
+	let Function(x,y){//this is modifier of the Function(x,y) in classB;
+		
+	}
+
+access:
+	let Function(x,y){
+		
+	}
+
+access:
+	let VarName;
+};
+
+let Function(x,y){
+	
+}
+ let funName = Lambada(x,y){};
+
+ let main(){
+	 let obj = new Name();
+	 obj.Function(1,2);
+	 let R = funName(3,4);
+
+ }
