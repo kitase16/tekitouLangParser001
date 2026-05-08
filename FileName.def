@@ -23,6 +23,8 @@
 #define correct as 4 after by any and name fix //delete command is not arrived yet so this is for deleteable command
 #define block as 1 after by first and name fix //block([?]){} is as arrived. it is breakable.
 #define break as 3 after by 5 and name fix
+#define .syntax as 7 by obj syntax name not fix 
+
 
 class Name{
 
@@ -45,9 +47,14 @@ let Function(x,y){
 }
  let funName = Lambada(x,y){};
 
+ let test(obj){
+	 obj.Function(1,2);
+ }
+
  let main(){
 	 let obj = new Name();
 	 obj.Function(1,2);
 	 let R = funName(3,4);
+	 obj.test();
 
  }
